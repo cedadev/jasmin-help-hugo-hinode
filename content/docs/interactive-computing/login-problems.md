@@ -31,10 +31,8 @@ contact JASMIN support.
 
   * **There is a problem with the server you're trying to connect to**
     * The server may be overloaded. Please try connecting again later or via another server.
-
   * **The connection is timing out**
     * This can happen on a slow network connection or if you are physically far from JASMIN servers. You can extend this timeout in your SSH config by adding the `ConnectTimeout` option followed by a number of seconds.
-
   * **You have not yet been granted `jasmin-login` access or your access has expired.**
     * To check, go to [My services](https://accounts.jasmin.ac.uk/services/my_services/?page=1&active=1&_apply_filters=1) on the JASMIN accounts portal and check that `Login Services : jasmin-login` is listed with a green box and a tick like this: {{<icon fas square-check text-success>}} `USER`. If not, then you either need to [apply for or extend your `jasmin-login` access](https://accounts.jasmin.ac.uk/services/login_services/jasmin-login/). If you have already done this recently, you may simply need to wait for it to be approved. Note, that if you have been granted access to a group workspace, you still need `jasmin-login` access in order to connect to JASMIN machines.
 

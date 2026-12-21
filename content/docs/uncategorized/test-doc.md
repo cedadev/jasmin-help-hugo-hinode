@@ -26,7 +26,7 @@ As an example, the following shortcode displays a responsive table that uses adv
 
 <!-- markdownlint-disable MD037 MD058 -->
 {{< example lang="markdown" >}}
-{{</* table sortable="true" searchable="true" paginate="true" pagination=5 */>}}
+{{</* table sortable="true" paginate="true" pagination=5 searchable="true" */>}}
 |  #  | Heading |
 |-----|---------|
 |  1. | Item 1  |

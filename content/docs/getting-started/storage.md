@@ -152,7 +152,7 @@ JASMIN scratch volumes are summarised below:
 
 path | type | size | purpose | usage limit | deletion policy
 ---|---|---|---|---|---
-`/work/scratch-pw[4567]` | PFS | 500 TB each | Intermediate storage for LOTUS jobs | 100 TB max across all 4 volumes | 28 days
+`/work/scratch-pw4`<br>`/work/scratch-pw5`<br>`/work/scratch-pw6`<br>`/work/scratch-pw7`| PFS | 500TB<br>500TB<br>200TB<br>200TB<br>| Intermediate storage for LOTUS jobs | 50 TB max across all 4 volumes | 28 days
 `/work/scratch-nopw2` | SSD | 200 TB | As above but where small-file performance is needed | 10 TB max | 28 days
 {.table .table-striped}
 

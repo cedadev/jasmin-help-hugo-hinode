@@ -264,11 +264,3 @@
   gcm = true
   nonce = false
   force = true
-
-[modules.hinode.csp]
-  connect-src = ["api.github.com", "unpkg.com", "www.githubstatus.com", "data:"]
-  font-src = ["cdn.jsdelivr.net"]
-  script-src = ["cdn.jsdelivr.net", "unpkg.com"]
-
-[headers.netlify]
-  source = "netlify-source.toml"

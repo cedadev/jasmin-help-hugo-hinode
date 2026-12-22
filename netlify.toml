@@ -25,33 +25,45 @@
   publish = 'public'
   targetPort = 1313
 
-[[plugins]]
-  package = 'netlify-plugin-hugo-cache-resources'
-
 [[headers]]
   for = '/**'
 
   [headers.values]
     Access-Control-Allow-Origin = '*'
+    Content-Security-Policy = "        base-uri 'self'; connect-src 'self' *.analytics.google.com *.google.com *.google-analytics.com *.googletagmanager.com api.github.com unpkg.com www.githubstatus.com data:; default-src 'none'; font-src 'self' fonts.gstatic.com cdn.jsdelivr.net data:; form-action 'self'; frame-ancestors 'self'; frame-src *.googletagmanager.com player.cloudinary.com www.youtube-nocookie.com www.youtube.com player.vimeo.com; img-src 'self' *.google-analytics.com *.googletagmanager.com googletagmanager.com ssl.gstatic.com www.gstatic.com data: blob: *.imgix.net *.imagekit.io *.cloudinary.com i.ytimg.com tile.openstreetmap.org i.vimeocdn.com; manifest-src 'self'; media-src 'self'; object-src 'none'; script-src 'self' cdn.jsdelivr.net unpkg.com *.google-analytics.com *.googletagmanager.com *.analytics.google.com googletagmanager.com tagmanager.google.com player.vimeo.com; style-src 'self' googletagmanager.com tagmanager.google.com fonts.googleapis.com www.youtube.com 'unsafe-inline'; "
+    Permissions-Policy = 'geolocation=(), midi=(), sync-xhr=(), microphone=(), camera=(), magnetometer=(), gyroscope=(), fullscreen=(), payment=() '
+    Referrer-Policy = 'strict-origin'
+    Strict-Transport-Security = 'max-age=31536000; includeSubDomains; preload'
+    X-Content-Type-Options = 'nosniff'
+    X-XSS-Protection = '1; mode=block'
+    cache-control = 'max-age=0, no-cache, no-store, must-revalidate '
+
+[[plugins]]
+  package = 'netlify-plugin-hugo-cache-resources'
+
+[[headers]]
+  for = '/*'
+
+  [headers.values]
+    Access-Control-Allow-Origin = '*'
     Content-Security-Policy = """
         base-uri 'self'; \
-        connect-src 'self' *.analytics.google.com *.google.com *.google-analytics.com *.googletagmanager.com; \
+        connect-src 'self' *.analytics.google.com *.google.com *.google-analytics.com *.googletagmanager.com api.github.com unpkg.com www.githubstatus.com data:; \
         default-src 'none'; \
-        font-src 'self' fonts.gstatic.com data:; \
+        font-src fonts.gstatic.com data: cdn.jsdelivr.net; \
         form-action 'self'; \
         frame-ancestors 'self'; \
         frame-src *.googletagmanager.com player.cloudinary.com www.youtube-nocookie.com www.youtube.com player.vimeo.com; \
-        img-src 'self' *.google-analytics.com *.googletagmanager.com googletagmanager.com ssl.gstatic.com www.gstatic.com data: *.imgix.net *.imagekit.io *.cloudinary.com i.ytimg.com tile.openstreetmap.org i.vimeocdn.com; \
-        manifest-src 'self'; \
-        media-src 'self'; \
+        img-src 'self' blob: *.google-analytics.com *.googletagmanager.com googletagmanager.com ssl.gstatic.com www.gstatic.com data: *.imgix.net *.imagekit.io *.cloudinary.com i.ytimg.com tile.openstreetmap.org i.vimeocdn.com; \
         object-src 'none'; \
-        script-src 'self' *.google-analytics.com *.googletagmanager.com *.analytics.google.com googletagmanager.com tagmanager.google.com player.vimeo.com; \
+        script-src 'self' *.google-analytics.com *.googletagmanager.com *.analytics.google.com googletagmanager.com tagmanager.google.com cdn.jsdelivr.net unpkg.com player.vimeo.com; \
         style-src 'self' googletagmanager.com tagmanager.google.com fonts.googleapis.com www.youtube.com 'unsafe-inline'; \
         """
     Permissions-Policy = 'geolocation=(), midi=(), sync-xhr=(), microphone=(), camera=(), magnetometer=(), gyroscope=(), fullscreen=(), payment=() '
     Referrer-Policy = 'strict-origin'
     Strict-Transport-Security = 'max-age=31536000; includeSubDomains; preload'
     X-Content-Type-Options = 'nosniff'
+    X-Frame-Options = 'SAMEORIGIN'
     X-XSS-Protection = '1; mode=block'
     cache-control = 'max-age=0, no-cache, no-store, must-revalidate '
 

@@ -5,17 +5,17 @@
     Access-Control-Allow-Origin = '*'
     Content-Security-Policy = """
         base-uri 'self'; \
-        connect-src 'self' *.analytics.google.com *.google.com *.google-analytics.com *.googletagmanager.com cedadev.github.io d3hb14vkzrxvla.cloudfront.net beaconapi.helpscout.net *.civiccomputing.com; \
+        connect-src 'self' *.analytics.google.com *.google.com *.google-analytics.com *.googletagmanager.com api.github.com unpkg.com www.githubstatus.com data: cedadev.github.io d3hb14vkzrxvla.cloudfront.net beaconapi.helpscout.net *.civiccomputing.com; \
         default-src 'none'; \
-        font-src 'self' fonts.gstatic.com data:; \
+        font-src 'self' fonts.gstatic.com cdn.jsdelivr.net data:; \
         form-action 'self'; \
         frame-ancestors 'self' http://localhost:1313 gethinode.com; \
         frame-src *.googletagmanager.com player.cloudinary.com www.youtube-nocookie.com www.youtube.com player.vimeo.com; \
-        img-src 'self' *.google-analytics.com *.googletagmanager.com googletagmanager.com ssl.gstatic.com www.gstatic.com beaconapi.helpscout.net data: *.imgix.net *.imagekit.io *.cloudinary.com i.ytimg.com tile.openstreetmap.org i.vimeocdn.com; \
+        img-src 'self' *.google-analytics.com *.googletagmanager.com googletagmanager.com ssl.gstatic.com www.gstatic.com beaconapi.helpscout.net data: blob: *.imgix.net *.imagekit.io *.cloudinary.com i.ytimg.com tile.openstreetmap.org i.vimeocdn.com; \
         manifest-src 'self'; \
         media-src 'self'; \
         object-src 'none'; \
-        script-src 'self' 'unsafe-inline' cc.cdn.civiccomputing.com cdn.jsdelivr.net code.jquery.com *.google-analytics.com *.googletagmanager.com *.analytics.google.com googletagmanager.com tagmanager.google.com player.vimeo.com *.myfonts.net *.helpscout.net; \
+        script-src 'self' 'unsafe-inline' cc.cdn.civiccomputing.com cdn.jsdelivr.net unpkg.com code.jquery.com *.google-analytics.com *.googletagmanager.com *.analytics.google.com googletagmanager.com tagmanager.google.com player.vimeo.com *.myfonts.net *.helpscout.net; \
         style-src-elem 'unsafe-inline' 'self' *.google.com fonts.googleapis.com *.myfonts.net; \
         style-src 'self' googletagmanager.com tagmanager.google.com fonts.googleapis.com www.youtube.com 'unsafe-inline'; \
         """

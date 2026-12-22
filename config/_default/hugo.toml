@@ -60,7 +60,7 @@ defaultContentLanguageInSubdir = false
   #  root = true
 
 [outputs]
-  home = ["HTML", "RSS", "server"] #, "llmstxt", "markdown"]   # add "llmscomponents" for documentation sites
+  home = ["HTML", "RSS", "server", "netlify"] #, "llmstxt", "markdown"]   # add "llmscomponents" for documentation sites
   #page = ["HTML", "markdown"]
   #section = ["HTML", "markdown"]
 
@@ -137,4 +137,4 @@ defaultContentLanguageInSubdir = false
   [segments.headers]
     [[segments.headers.includes]]
        kind = '{home}'
-       output = '{server}'
+       output = '{server,netlify}'

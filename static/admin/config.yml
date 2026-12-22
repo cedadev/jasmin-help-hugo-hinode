@@ -12,16 +12,141 @@ publish_mode: editorial_workflow
 
 collections:
 
-  - name: docs
-    label: Docs
+  - name: docs-general
+    label: General docs
     folder: /content/docs
-    nested:
-      depth: 2
-      summary: '{{title}}'
-    meta:
-      path:
-        widget: string
-        label: Path
+    fields:
+      - { label: title, name: title, widget: string }
+      - { label: description, name: description, widget: string, required: false }
+      - { label: slug, name: slug, widget: string, required: false }
+      - { label: aliases, name: aliases, widget: string, required: false }
+      - { label: weight, name: weight, widget: number, required: false }
+      - { label: tags, name: tags, widget: list, required: false }
+      - { label: body, name: body, widget: markdown }
+
+  - name: batch-computing
+    label: Batch computing
+    folder: /content/docs/batch-computing
+    fields:
+      - { label: title, name: title, widget: string }
+      - { label: description, name: description, widget: string, required: false }
+      - { label: slug, name: slug, widget: string, required: false }
+      - { label: aliases, name: aliases, widget: string, required: false }
+      - { label: weight, name: weight, widget: number, required: false }
+      - { label: tags, name: tags, widget: list, required: false }
+      - { label: body, name: body, widget: markdown }
+
+  - name: data-transfer
+    label: Data transfer
+    folder: /content/docs/data-transfer
+    fields:
+      - { label: title, name: title, widget: string }
+      - { label: description, name: description, widget: string, required: false }
+      - { label: slug, name: slug, widget: string, required: false }
+      - { label: aliases, name: aliases, widget: string, required: false }
+      - { label: weight, name: weight, widget: number, required: false }
+      - { label: tags, name: tags, widget: list, required: false }
+      - { label: body, name: body, widget: markdown }
+
+  - name: for-cloud-tenants
+    label: For cloud tenants
+    folder: /content/docs/for-cloud-tenants
+    fields:
+      - { label: title, name: title, widget: string }
+      - { label: description, name: description, widget: string, required: false }
+      - { label: slug, name: slug, widget: string, required: false }
+      - { label: aliases, name: aliases, widget: string, required: false }
+      - { label: weight, name: weight, widget: number, required: false }
+      - { label: tags, name: tags, widget: list, required: false }
+      - { label: body, name: body, widget: markdown }
+
+  - name: getting-started
+    label: Getting started
+    folder: /content/docs/getting-started
+    fields:
+      - { label: title, name: title, widget: string }
+      - { label: description, name: description, widget: string, required: false }
+      - { label: slug, name: slug, widget: string, required: false }
+      - { label: aliases, name: aliases, widget: string, required: false }
+      - { label: weight, name: weight, widget: number, required: false }
+      - { label: tags, name: tags, widget: list, required: false }
+      - { label: body, name: body, widget: markdown }
+
+  - name: interactive-computing
+    label: Interactive computing
+    folder: /content/docs/interactive-computing
+    fields:
+      - { label: title, name: title, widget: string }
+      - { label: description, name: description, widget: string, required: false }
+      - { label: slug, name: slug, widget: string, required: false }
+      - { label: aliases, name: aliases, widget: string, required: false }
+      - { label: weight, name: weight, widget: number, required: false }
+      - { label: tags, name: tags, widget: list, required: false }
+      - { label: body, name: body, widget: markdown }
+
+  - name: long-term-archive-storage
+    label: Long-term archive storage
+    folder: /content/docs/long-term-archive-storage
+    fields:
+      - { label: title, name: title, widget: string }
+      - { label: description, name: description, widget: string, required: false }
+      - { label: slug, name: slug, widget: string, required: false }
+      - { label: aliases, name: aliases, widget: string, required: false }
+      - { label: weight, name: weight, widget: number, required: false }
+      - { label: tags, name: tags, widget: list, required: false }
+      - { label: body, name: body, widget: markdown }
+
+  - name: mass
+    label: MASS
+    folder: /content/docs/mass
+    fields:
+      - { label: title, name: title, widget: string }
+      - { label: description, name: description, widget: string, required: false }
+      - { label: slug, name: slug, widget: string, required: false }
+      - { label: aliases, name: aliases, widget: string, required: false }
+      - { label: weight, name: weight, widget: number, required: false }
+      - { label: tags, name: tags, widget: list, required: false }
+      - { label: body, name: body, widget: markdown }
+
+  - name: short-term-project-storage
+    label: Short-term project storage
+    folder: /content/docs/short-term-project-storage
+    fields:
+      - { label: title, name: title, widget: string }
+      - { label: description, name: description, widget: string, required: false }
+      - { label: slug, name: slug, widget: string, required: false }
+      - { label: aliases, name: aliases, widget: string, required: false }
+      - { label: weight, name: weight, widget: number, required: false }
+      - { label: tags, name: tags, widget: list, required: false }
+      - { label: body, name: body, widget: markdown }
+
+  - name: software-on-jasmin
+    label: Software on JASMIN
+    folder: /content/docs/software-on-jasmin
+    fields:
+      - { label: title, name: title, widget: string }
+      - { label: description, name: description, widget: string, required: false }
+      - { label: slug, name: slug, widget: string, required: false }
+      - { label: aliases, name: aliases, widget: string, required: false }
+      - { label: weight, name: weight, widget: number, required: false }
+      - { label: tags, name: tags, widget: list, required: false }
+      - { label: body, name: body, widget: markdown }
+
+  - name: uncategorized
+    label: Uncategorized
+    folder: /content/docs/uncategorized
+    fields:
+      - { label: title, name: title, widget: string }
+      - { label: description, name: description, widget: string, required: false }
+      - { label: slug, name: slug, widget: string, required: false }
+      - { label: aliases, name: aliases, widget: string, required: false }
+      - { label: weight, name: weight, widget: number, required: false }
+      - { label: tags, name: tags, widget: list, required: false }
+      - { label: body, name: body, widget: markdown }
+
+  - name: workflow-management
+    label: Workflow management
+    folder: /content/docs/workflow-management
     fields:
       - { label: title, name: title, widget: string }
       - { label: description, name: description, widget: string, required: false }

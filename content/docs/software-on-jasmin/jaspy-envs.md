@@ -72,9 +72,6 @@ You can list the currently available Jaspy environments using:
 
 {{<command user="user" host="sci-vm-02">}}
 module avail jaspy
--------------------------------- /apps/jasmin/modulefiles ----------------------------------
-   jaspy/3.10/v20230718    jaspy/3.11/v20240508        snappy/8.0/jaspy-3.7-r20210320
-   jaspy/3.11/v20240302    jaspy/3.11/v20240815 (D)
 {{</command>}}
 
 This lists all jaspy modules (i.e. environments) that can be loaded.
@@ -83,15 +80,25 @@ This lists all jaspy modules (i.e. environments) that can be loaded.
 
 The packages available in the Jaspy environments can be found by searching the
 GitHub repository where the Conda environment files are defined. This table
-lists all the Jaspy Python 3.7+ environments provided on JASMIN and specifies
+lists all the Jaspy Python 3 environments provided on JASMIN and specifies
 the current (default) version.
 
 Jaspy Python Environment |  Versioned list of software packages |  Default? |  Comments / Issues
 ---|---|---|---
-jaspy/3.10/v20230718 | [List of packages including versions](https://github.com/cedadev/ceda-jaspy-envs/blob/main/environments/py3.10/mf-22.11.1-4/jaspy3.10-mf-22.11.1-4-v20230718/final_spec.yml) | No |
-jaspy/3.11/v20240302 | [List of packages including versions](https://github.com/cedadev/ceda-jaspy-envs/blob/main/environments/py3.11/mf3-23.11.0-0/jaspy3.11-mf3-23.11.0-0-v20240302/final_spec.yml) | No  |
-jaspy/3.11/v20240508 | [List of packages including versions](https://github.com/cedadev/ceda-jaspy-envs/blob/main/environments/py3.11/mf3-23.11.0-0/jaspy3.11-mf3-23.11.0-0-v20240508/final_spec.yml) | No  |
-jaspy/3.11/v20240815 | [List of packages including versions](https://github.com/cedadev/ceda-jaspy-envs/blob/main/environments/py3.11/mf3-23.11.0-0/jaspy3.11-mf3-23.11.0-0-v20240815/final-spec.yml) | Yes  | [Release notes](https://github.com/cedadev/ceda-jaspy-envs/releases/tag/jaspy3.11_v20240815)
+jaspy/3.11/v20240815 | [List of packages including versions](https://github.com/cedadev/ceda-jaspy-envs/blob/main/environments/py3.12/mf3-25.3.0-3/jaspy3.12-mf3-25.3.0-3-v20250704/final-spec.yml) | until 2027-01-15 | [Release notes](https://github.com/cedadev/ceda-jaspy-envs/releases/tag/jaspy3.12_v20250704)
+jaspy/3.14/v20261214 | [List of packages including versions](https://github.com/cedadev/ceda-jaspy-envs/blob/main/environments/py3.14/mf3-26.9.4-2/jaspy3.14-mf3-26.9.4-2-v20261214/final-spec.yml) | from 2027-01-15  | [Release notes](https://github.com/cedadev/ceda-jaspy-envs/releases/tag/jaspy3.14_v20261214)
+{.table .table-striped}
+
+### JasML Python (plus other tools) environments for machine learning
+
+The JasML enviroments are based on Jaspy but add extra Python packages relevant to machine learning.
+This table lists all the Jaspy Python 3 environments provided on JASMIN and specifies
+the current (default) version.
+
+JasML Python Environment |  Versioned list of software packages |  Default? |  Comments / Issues
+---|---|---|---
+jasml/3.13/v20261214 | (https://github.com/cedadev/ceda-jaspy-envs/blob/main/environments/py3.14/mf3-26.9.4-2/jasml3.13-mf3-26.9.4-2-v20261214/final-spec.yml) | YES | [Release notes](https://github.com/cedadev/ceda-jaspy-envs/releases/tag/jaspy3.14_v20261214)
+
 {.table .table-striped}
 
 ### Jaspy Python 2.7 (plus other tools) environments
@@ -103,22 +110,13 @@ Environments for the "R" programming language are packaged into separate
 software environments, known as "JasR". This table lists all the Jaspy R
 environments provided on JASMIN and specifies the current (default) version.
 
-{{<alert alert-type="danger" >}}
-We are aware of a newly discovered vulnerability in the R Language (CVE-2024-27322) which allows arbitrary code execution from maliciously built RDS (R Data Serialisation) files.
-
-We will be updating to the latest version of R as soon as possible to remove this vulnerability, but we do not plan to remove access to R beforehand.
-Our advice, as always, is to not open data from untrusted sources and not to install untrusted packages from CRAN.
-
-Please note that this position may change at short notice as more information becomes available- this notice was last updated on Friday 10th May 2024.
-
-
-{{< /alert >}}
-
 Jaspy R Environment ("JasR") |  Versioned list of software packages|  Default?
+
 ---|---|---
-jasr/4.2/v20230718  |  [List of packages including versions](https://github.com/cedadev/ceda-jaspy-envs/blob/main/environments/r4.2/mf-22.11.1-4/jasr4.2-mf-22.11.1-4-v20230718/final_spec.yml) | No |
-jasr/4.3/v20240320  |  [List of packages including versions](https://github.com/cedadev/ceda-jaspy-envs/blob/main/environments/r4.3/mf3-23.11.0-0/jasr4.3-mf3-23.11.0-0-v20240320/final_spec.yml)  | No |
-jasr/4.3/v20240815  |  [List of packages including versions](https://github.com/cedadev/ceda-jaspy-envs/blob/main/environments/r4.3/mf3-23.11.0-0/jasr4.3-mf3-23.11.0-0-v20240815/final-spec.yml)| Yes | [Release notes](https://github.com/cedadev/ceda-jaspy-envs/releases/tag/jaspy3.11_v20240815)
+jasr/4.4/v20250704  |  [List of packages including versions](https://github.com/cedadev/ceda-jaspy-envs/blob/main/environments/r4.4/mf3-23.11.0-0/jasr4.4-mf3-23.11.0-0-v20250704/final-spec.yml)| No               | [Release notes](https://github.com/cedadev/ceda-jaspy-envs/releases/tag/jaspy3.12_v20250704)
+jasr/4.4/v20250902  |  [List of packages including versions](https://github.com/cedadev/ceda-jaspy-envs/blob/main/environments/r4.4/mf3-23.11.0-0/jasr4.4-mf3-23.11.0-0-v20250902/final-spec.yml)| No               | [Release notes](https://github.com/cedadev/ceda-jaspy-envs/releases/tag/jasr4.4_v20250902)
+jasr/4.4/v20251122  |  [List of packages including versions](https://github.com/cedadev/ceda-jaspy-envs/blob/main/environments/r4.4/mf3-23.11.0-0/jasr4.4-mf3-23.11.0-0-v20251122/final-spec.yml)| until 2027-01-15 | [Release notes](https://github.com/cedadev/ceda-jaspy-envs/releases/tag/jasr4.4_v20251122)
+jasr/4.5/v20261217  |  [List of packages including versions](https://github.com/cedadev/ceda-jaspy-envs/blob/main/environments/r4.5/mf3-26.9.4-2/jasr5.1-mf3-26.9.4-2-v20261217/final-spec.yml  )| from 2027-01-15  | [Release notes](https://github.com/cedadev/ceda-jaspy-envs/releases/tag/jaspy3.14_v20261214)
 {.table .table-striped}
 
 The available R environments can be listed with:
@@ -133,7 +131,7 @@ Jaspy environments are labelled as "jaspy/<python_version>/<release>". The
 environment is selected and activated using the "module load" command:
 
 {{<command user="user" host="sci-vm-02">}}
-module load jaspy/3.10/v20230718
+module load jaspy/3.14/v20261214
 {{</command>}}
 
 However, if you wish to get the latest environment for a given Python version

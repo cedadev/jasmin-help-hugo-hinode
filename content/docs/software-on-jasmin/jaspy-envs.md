@@ -110,9 +110,8 @@ Environments for the "R" programming language are packaged into separate
 software environments, known as "JasR". This table lists all the Jaspy R
 environments provided on JASMIN and specifies the current (default) version.
 
-Jaspy R Environment ("JasR") |  Versioned list of software packages|  Default?
-
----|---|---
+Jaspy R Environment ("JasR") |  Versioned list of software packages|  Default? |  Comments / Issues
+---|---|---|---
 jasr/4.4/v20250704  |  [List of packages including versions](https://github.com/cedadev/ceda-jaspy-envs/blob/main/environments/r4.4/mf3-23.11.0-0/jasr4.4-mf3-23.11.0-0-v20250704/final-spec.yml)| No               | [Release notes](https://github.com/cedadev/ceda-jaspy-envs/releases/tag/jaspy3.12_v20250704)
 jasr/4.4/v20250902  |  [List of packages including versions](https://github.com/cedadev/ceda-jaspy-envs/blob/main/environments/r4.4/mf3-23.11.0-0/jasr4.4-mf3-23.11.0-0-v20250902/final-spec.yml)| No               | [Release notes](https://github.com/cedadev/ceda-jaspy-envs/releases/tag/jasr4.4_v20250902)
 jasr/4.4/v20251122  |  [List of packages including versions](https://github.com/cedadev/ceda-jaspy-envs/blob/main/environments/r4.4/mf3-23.11.0-0/jasr4.4-mf3-23.11.0-0-v20251122/final-spec.yml)| until 2027-01-15 | [Release notes](https://github.com/cedadev/ceda-jaspy-envs/releases/tag/jasr4.4_v20251122)

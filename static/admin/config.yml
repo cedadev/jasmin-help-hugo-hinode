@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
+site_url: https://jasmin-help-test.ceda.ac.uk
+
+backend:
+  name: github
+  repo: cedadev/jasmin-help-test
+  auth_methods: [token]
+
+media_folder: /assets/img
+public_folder: /img
+publish_mode: editorial_workflow
+
+collections:
+
+  - name: docs
+    label: Docs
+    folder: /content/docs
+    nested:
+      depth: 2
+      summary: '{{title}}'
+    meta:
+      path:
+        widget: string
+        label: Path
+    fields:
+      - { label: title, name: title, widget: string }
+      - { label: description, name: description, widget: string, required: false }
+      - { label: slug, name: slug, widget: string, required: false }
+      - { label: aliases, name: aliases, widget: string, required: false }
+      - { label: weight, name: weight, widget: number, required: false }
+      - { label: tags, name: tags, widget: list, required: false }
+      - { label: body, name: body, widget: markdown }

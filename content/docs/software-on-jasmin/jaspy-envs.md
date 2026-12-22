@@ -97,7 +97,7 @@ the current (default) version.
 
 JasML Python Environment |  Versioned list of software packages |  Default? |  Comments / Issues
 ---|---|---|---
-jasml/3.13/v20261214 | (https://github.com/cedadev/ceda-jaspy-envs/blob/main/environments/py3.14/mf3-26.9.4-2/jasml3.13-mf3-26.9.4-2-v20261214/final-spec.yml) | YES | [Release notes](https://github.com/cedadev/ceda-jaspy-envs/releases/tag/jaspy3.14_v20261214)
+jasml/3.13/v20261214 | [List of packages including versions](https://github.com/cedadev/ceda-jaspy-envs/blob/main/environments/py3.14/mf3-26.9.4-2/jasml3.13-mf3-26.9.4-2-v20261214/final-spec.yml) | YES | [Release notes](https://github.com/cedadev/ceda-jaspy-envs/releases/tag/jaspy3.14_v20261214)
 
 {.table .table-striped}
 

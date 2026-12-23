@@ -123,7 +123,8 @@ To use another version:
 3. Activate the environment you want: `conda activate <environment-path>`
 4. Register it as a kernel: `register-kernel`
 
-The kernel will then appear in your list of available kernels and persist across
+After a few minutes, the kernel will then appear in your list of available
+kernels and persist across
 sessions. Older versions are maintained for the same period as they are available
 on the scientific analysis servers.
 

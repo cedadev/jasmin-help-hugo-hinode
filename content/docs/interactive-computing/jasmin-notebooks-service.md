@@ -111,19 +111,21 @@ the ORCHID access role. See the
 for more details.
 
 ## Using Different Kernels
-### Old Jaspy and JasR Versions
+### Other Jaspy, JasR and JasML Versions
 
-While the notebook service provides the latest Jaspy and JasR versions as default
-kernels, all older versions are also available. To use an older version:
+The notebook service provides a single version of each of Jaspy, JasR and JasML as default
+kernels, usually the latest version, but all other versions are also available.
+
+To use another version:
 
 1. Open a terminal in JupyterLab (File → New → Terminal)
-2. Run `conda env list` to see all available Jaspy and JasR environments
-3. Activate the environment you want: `conda activate <environment-name>`
+2. Run `ls -d /apps/jasmin/jaspy/miniforge_envs/jas*/*/envs/*` to see all available Jaspy and JasR environments
+3. Activate the environment you want: `conda activate <environment-path>`
 4. Register it as a kernel: `register-kernel`
 
 The kernel will then appear in your list of available kernels and persist across
-sessions. These older versions are maintained for the same period as they are
-available on the scientific analysis servers.
+sessions. Older versions are maintained for the same period as they are available
+on the scientific analysis servers.
 
 If you previously registered a conda environment as a kernel using `python -m ipykernel install`, and are having package loading problems, see [My conda environment kernel doesn't find packages](#my-conda-environment-kernel-doesnt-find-packages-that-are-installed-in-the-environment) for an explanation and fix.
 

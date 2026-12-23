@@ -3,7 +3,7 @@ copyright = "Copyright © 2026 Science and Technology Facilities Council."
 enableGitInfo = true #true #for production
 
 # additional settings
-baseURL = 'https://jasmin-help-test.jasmin.ac.uk' # change this for testing elsewhere
+baseURL = 'https://help.jasmin.ac.uk' # change this for testing elsewhere
 canonifyURLs = false # true if deployed to a subdirectory, e.g. https://help.jasmin.ac.uk/hugo-hinode/
 enableEmoji = true
 enableRobotsTXT = true

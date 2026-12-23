@@ -8,6 +8,7 @@ aliases:
 - /docs/data-transfer/jasmin-external-connections
 - /docs/data-transfer/bbcp
 - /docs/article-under-review
+- /docs/data-transfer/transfers-from-archer2
 description: Article under review or removed
 slug: article-under-review-or-removed
 title: Article under review or removed

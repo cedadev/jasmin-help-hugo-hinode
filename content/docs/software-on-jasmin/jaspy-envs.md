@@ -1,8 +1,10 @@
 ---
-aliases: /article/4729-jaspy-envs
+title: Jaspy Software Environments (Python 3, R and other tools)
 description: Jaspy Software Environments (Python 3, R and other tools)
 slug: jaspy-envs
-title: Jaspy Software Environments (Python 3, R and other tools)
+aliases: /article/4729-jaspy-envs
+weight: null
+tags: []
 ---
 
 {{<alert alert-type="danger">}}
@@ -63,6 +65,7 @@ if [[ $(hostname) =~ ^(sci-vm-|cylc|host)[0-9]+\. ]] ; then
     module load jaspy
 fi
 ```
+
 (Note: this pattern is also valid for the physical sci nodes, because they were LOTUS nodes which have been
 repurposed for interactive use.)
 
@@ -106,6 +109,7 @@ jasml/3.13/v20261214 | [List of packages including versions](https://github.com/
 Python 2.7 environments are no longer supported.
 
 ### JasR R environments
+
 Environments for the "R" programming language are packaged into separate
 software environments, known as "JasR". This table lists all the Jaspy R
 environments provided on JASMIN and specifies the current (default) version.
@@ -115,7 +119,7 @@ Jaspy R Environment ("JasR") |  Versioned list of software packages|  Default? |
 jasr/4.4/v20250704  |  [List of packages including versions](https://github.com/cedadev/ceda-jaspy-envs/blob/main/environments/r4.4/mf3-23.11.0-0/jasr4.4-mf3-23.11.0-0-v20250704/final-spec.yml)| No               | [Release notes](https://github.com/cedadev/ceda-jaspy-envs/releases/tag/jaspy3.12_v20250704)
 jasr/4.4/v20250902  |  [List of packages including versions](https://github.com/cedadev/ceda-jaspy-envs/blob/main/environments/r4.4/mf3-23.11.0-0/jasr4.4-mf3-23.11.0-0-v20250902/final-spec.yml)| No               | [Release notes](https://github.com/cedadev/ceda-jaspy-envs/releases/tag/jasr4.4_v20250902)
 jasr/4.4/v20251122  |  [List of packages including versions](https://github.com/cedadev/ceda-jaspy-envs/blob/main/environments/r4.4/mf3-23.11.0-0/jasr4.4-mf3-23.11.0-0-v20251122/final-spec.yml)| until 2027-01-15 | [Release notes](https://github.com/cedadev/ceda-jaspy-envs/releases/tag/jasr4.4_v20251122)
-jasr/4.5/v20261217  |  [List of packages including versions](https://github.com/cedadev/ceda-jaspy-envs/blob/main/environments/r4.5/mf3-26.9.4-2/jasr5.1-mf3-26.9.4-2-v20261217/final-spec.yml  )| from 2027-01-15  | [Release notes](https://github.com/cedadev/ceda-jaspy-envs/releases/tag/jaspy3.14_v20261214)
+jasr/4.5/v20261217  |  [List of packages including versions](https://github.com/cedadev/ceda-jaspy-envs/blob/main/environments/r4.5/mf3-26.9.4-2/jasr5.1-mf3-26.9.4-2-v20261217/final-spec.yml)| from 2027-01-15  | [Release notes](https://github.com/cedadev/ceda-jaspy-envs/releases/tag/jaspy3.14_v20261214)
 {.table .table-striped}
 
 The available R environments can be listed with:
@@ -126,7 +130,7 @@ module avail jasr
 
 ## Understanding versioning with Jaspy/JasR
 
-Jaspy environments are labelled as "jaspy/<python_version>/<release>". The
+Jaspy environments are labelled as "jaspy/&#60;python_version>/<release>". The
 environment is selected and activated using the "module load" command:
 
 {{<command user="user" host="sci-vm-02">}}
@@ -194,14 +198,14 @@ other information.
 If you would like us to add a new package, or an updated version, to the Jaspy
 environments on JASMIN then please use one of the following approaches:
 
-  1. Contact the JASMIN helpdesk with the subject: "Request for Jaspy update: <package name>"
-  2. Get a GitHub account and add an issue to the `ceda-jaspy-envs` repository at:
-    1. <https://github.com/cedadev/ceda-jaspy-envs/issues/new>
+1. Contact the JASMIN helpdesk with the subject: "Request for Jaspy update: <package name>"
+2. Get a GitHub account and add an issue to the `ceda-jaspy-envs` repository at:
+3. <https://github.com/cedadev/ceda-jaspy-envs/issues/new>
 
 ## Conda method of "activating" Jaspy environments
 
 Jaspy environments can also be activated in a more traditional way using
-standard the standard conda approach, for example:
+the standard conda approach, for example:
 
 List the available environments:
 
@@ -209,7 +213,7 @@ List the available environments:
 conda info --envs
 (out)# conda environments:
 (out)#
-(out)base                  *  /apps/jasmin/jaspy/miniforge_envs/jaspy3.11/mf3-23.11.0-0
+(out)base                  \*  /apps/jasmin/jaspy/miniforge_envs/jaspy3.11/mf3-23.11.0-0
 (out)jaspy3.11-mf3-23.11.0-0-v20240302     /apps/jasmin/jaspy/miniforge_envs/jaspy3.11/mf3-23.11.0-0/envs/jaspy3.11-mf3-23.11.0-0-v20240302
 (out)jaspy3.11-mf3-23.11.0-0-v20240508     /apps/jasmin/jaspy/miniforge_envs/jaspy3.11/mf3-23.11.0-0/envs/jaspy3.11-mf3-23.11.0-0-v20240508
 (out)jaspy3.11-mf3-23.11.0-0-v20240815     /apps/jasmin/jaspy/miniforge_envs/jaspy3.11/mf3-23.11.0-0/envs/jaspy3.11-mf3-23.11.0-0-v20240815

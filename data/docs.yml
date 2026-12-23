@@ -86,7 +86,6 @@
     - title: rclone
     - title: rsync scp sftp
     - title: scheduling automating transfers
-    - title: transfers from archer2
 
 - title: short term project storage
   pages:

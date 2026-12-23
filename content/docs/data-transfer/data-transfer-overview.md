@@ -11,7 +11,7 @@ This article introduces the topic of data transfer to/from JASMIN.
 
 As a JASMIN user you are very likely to be involved in data transfer. You
 might need to copy data files/directories from JASMIN to remote sites (such as
-your own PC, MONSooN or ARCHER2) or bring new data on to JASMIN. These data
+your own PC, MONSooN or elsewhere) or bring new data on to JASMIN. These data
 transfer articles explain how to use the basic
 {{<link "data-transfer-tools">}}transfer tools{{</link>}} such as `rsync` and `scp`
 as well as more sophisticated services such as {{<link "globus-transfers-with-jasmin">}}Globus{{</link>}}. They also cover which

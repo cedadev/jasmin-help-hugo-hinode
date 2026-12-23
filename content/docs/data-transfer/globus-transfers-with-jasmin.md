@@ -84,15 +84,11 @@ that.
 This is covered as one of the examples in our [Globus command-line interface](globus-command-line-interface/#6-interact-with-a-collection-that-requires-authentication)
 article.
 
-
-
 ## Where to/from?
 
-Don't forget that to actually transfer data to/from JASMIN (e.g. step 8, above), you'll need another
-collection somewhere else. If you're transferring data from ARCHER2, you can use their
-{{<link "https://app.globus.org/file-manager/collections/3e90d018-0d05-461a-bbaf-aab605283d21/overview">}}ARCHER2 filesystems collection (id: `3e90d018-0d05-461a-bbaf-aab605283d21`){{</link>}}
-
-If not, unless your institution runs a Globus collection, you'll need to 
+Globus transfers happen between collections, so to actually transfer data to/from JASMIN (e.g. step 8, above), you'll need another
+collection somewhere else. If you're transferring data from another HPC site, there's a good chance that 
+there will be a Globus collection there. If not, unless the other institution runs a Globus collection, you'll need to
 install a small piece of software called [Globus Connect Personal]({{% ref "globus-connect-personal" %}})
 on a machine at that end that is able to read/write the data that you want to transfer.
 A good idea is to try this on your own desktop/laptop first.

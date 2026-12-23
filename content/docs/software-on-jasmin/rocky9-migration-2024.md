@@ -13,8 +13,8 @@ tags:
 - jasmin-sci
 ---
 
-{{< alert color="success" icon="fas circle-exclamation" >}}
-Lots of updated information below about the new Rocky Linux 9 environment on JASMIN: please read, and keep checking back here regularly for now.
+{{< alert color="warning" icon="fas circle-exclamation" >}}
+This artcile is no longer needed and will be removed in due course.
 {{</alert>}}
 
 ## Introduction
@@ -182,7 +182,6 @@ name | status | notes
 
 Notes:
 
-- Tested with `sshftp` (GridFTP over SSH) from ARCHER2
 - Same applies re. **SSH client version**, see [login nodes]({{% ref "#login-nodes" %}})
 - The software collection `jasmin-xfer` available as per [xfer servers, above]({{% ref "#xfer-servers" %}})
 - `hpxfer` access role **no longer required for these new servers** (role will be retired along with the old servers in due course, so no need to renew if you move to the new servers)

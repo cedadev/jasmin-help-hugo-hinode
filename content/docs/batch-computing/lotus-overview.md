@@ -53,8 +53,8 @@ for dedicated HPC facilities, rather as a complementary environment in which
 model outputs can be analyzed and compared with observational data. Users with
 large-scale compute-heavy requirements (in particular those requiring large-scale
 parallel processing) should look to access other parts of the national
-HPC infrastructure such as [ARCHER2](http://www.archer2.ac.uk/) or
-[MONSooN](http://collab.metoffice.gov.uk/twiki/bin/view/Support/MONSooN).
+HPC infrastructure such as
+[MONSooN](http://collab.metoffice.gov.uk/twiki/bin/view/Support/MONSooN) or other systems.
 
 *The exact number of cores available varies for operational reasons.
 
